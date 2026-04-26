@@ -1,0 +1,39 @@
+# ─── Sensitive / Auth ────────────────────────────────────────────────────────
+token_cache.bin        # MSAL cached tokens — never commit this
+#config.py              # contains credentials if any were saved
+
+# ─── Generated Output ─────────────────────────────────────────────────────────
+*.xlsx
+*.log
+extractor.log
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ─── Temp / OS ────────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
